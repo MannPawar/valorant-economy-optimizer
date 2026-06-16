@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+xgboost
+scikit-learn
+scipy
+requests
+tqdm
+google-generativeai
+anthropic
+# Optional: gurobipy is required only for the Gurobi-backed solver (pipeline.py,
+# gurobi_optimizer.py). Requires a license. The Streamlit app uses scipy instead.
+# gurobipy
